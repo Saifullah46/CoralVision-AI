@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — CoralVision AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .about-hero {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .about-section {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 212, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .about-section h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--aqua-glow);
+        }
+        
+        .about-section h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        
+        .about-section p {
+            color: var(--gray-200);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0;
+        }
+        
+        .about-section li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--gray-200);
+            line-height: 1.7;
+        }
+        
+        .about-section li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--aqua-glow);
+            font-weight: 700;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            padding: 1.5rem;
+            background: rgba(0, 212, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: translateY(-4px);
+            border-color: var(--aqua-glow);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .tech-item strong {
+            display: block;
+            font-family: 'Syne', sans-serif;
+            font-size: 1.1rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+        
+        .tech-item span {
+            color: var(--gray-300);
+            font-size: 0.9rem;
+        }
+        
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, var(--aqua-glow) 0%, var(--ocean-bright) 100%);
+            color: var(--white);
+            border: none;
+            border-radius: 12px;
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 212, 255, 0.3);
+            margin-top: 2rem;
+        }
+        
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0, 212, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Ocean Background -->
+    <div class="ocean-bg">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🪸</span>
+                <span class="logo-text">CoralVision</span>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Detector</a>
+                <a href="/about" class="nav-link active">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <div class="about-content">
+            <div class="about-hero">
+                <div class="badge">Marine Conservation Technology</div>
+                <h1 class="hero-title">
+                    About
+                    <span class="title-gradient">CoralVision</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Leveraging artificial intelligence to protect and monitor coral reef ecosystems worldwide
+                </p>
+            </div>
+
+            <div class="about-section">
+                <h2>🌊 Our Mission</h2>
+                <p>
+                    Coral reefs are among the most biodiverse and valuable ecosystems on Earth, yet they face unprecedented threats from climate change, ocean acidification, and rising sea temperatures. CoralVision was developed to provide marine conservationists, researchers, and environmentalists with an accessible, AI-powered tool to rapidly assess coral health.
+                </p>
+                <p>
+                    By detecting coral bleaching early, we can help prioritize conservation efforts, track ecosystem changes over time, and contribute to the global fight against reef degradation.
+                </p>
+            </div>
+
+            <div class="about-section">
+                <h2>🤖 The Technology</h2>
+                <p>
+                    CoralVision uses a state-of-the-art deep learning model based on EfficientNet-B0 architecture, specifically trained to classify coral health status with over 95% accuracy.
+                </p>
+                
+                <h3>How It Works</h3>
+                <p>
+                    Our system analyzes uploaded coral images through several sophisticated steps:
+                </p>
+                <ul>
+                    <li><strong>Image Processing:</strong> Images are standardized to 224×224 pixels and normalized for consistent analysis</li>
+                    <li><strong>Feature Extraction:</strong> EfficientNet-B0 extracts complex visual patterns that distinguish healthy from bleached coral</li>
+                    <li><strong>Classification:</strong> A trained neural network classifies the coral as either "Healthy" or "Bleached"</li>
+                    <li><strong>Confidence Scoring:</strong> The model provides a confidence percentage to indicate prediction reliability</li>
+                </ul>
+
+                <h3>Technology Stack</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <strong>PyTorch</strong>
+                        <span>Deep Learning Framework</span>
+                    </div>
+                    <div class="tech-item">
+                        <strong>EfficientNet-B0</strong>
+                        <span>Neural Network Architecture</span>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Flask</strong>
+                        <span>Web Framework</span>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Python</strong>
+                        <span>Backend Development</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>🔬 Model Performance</h2>
+                <p>
+                    Our EfficientNet-B0 model has been trained on thousands of coral reef images, achieving:
+                </p>
+                <ul>
+                    <li><strong>95%+ overall accuracy</strong> in distinguishing between healthy and bleached coral</li>
+                    <li><strong>Fast inference time</strong> — results typically generated in under 2 seconds</li>
+                    <li><strong>Robust performance</strong> across various lighting conditions and coral species</li>
+                    <li><strong>Reliable confidence scores</strong> to help users interpret predictions</li>
+                </ul>
+            </div>
+
+            <div class="about-section">
+                <h2>🌍 Why Coral Health Matters</h2>
+                <p>
+                    Coral bleaching occurs when corals expel the symbiotic algae (zooxanthellae) living in their tissues, usually due to environmental stress such as elevated water temperatures. Without these algae, corals lose their vibrant colors and their primary energy source.
+                </p>
+                <p>
+                    If stress conditions persist, bleached corals can die, leading to:
+                </p>
+                <ul>
+                    <li>Loss of marine biodiversity and habitat</li>
+                    <li>Reduced fish populations and fishing yields</li>
+                    <li>Decreased coastal protection from storms and erosion</li>
+                    <li>Economic impacts on tourism and local communities</li>
+                </ul>
+                <p>
+                    Early detection of coral bleaching allows for timely intervention and helps researchers track the health of reef systems over time.
+                </p>
+            </div>
+
+            <div class="about-section">
+                <h2>🚀 Future Development</h2>
+                <p>
+                    We're continuously working to improve CoralVision with planned enhancements including:
+                </p>
+                <ul>
+                    <li>Multi-class classification for different coral species</li>
+                    <li>Severity scoring for partial bleaching events</li>
+                    <li>Geographic mapping and tracking features</li>
+                    <li>Integration with marine research databases</li>
+                    <li>Mobile application for field deployment</li>
+                    <li>Real-time monitoring via underwater cameras</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="/" class="back-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Detector
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Powered by PyTorch & EfficientNet • Built for marine conservation</p>
+    </footer>
+</body>
+</html>
